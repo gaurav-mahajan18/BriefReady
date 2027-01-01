@@ -18,3 +18,8 @@ entrypoint = "backend.app:app"
 
 [tool.vercel.scripts]
 build = "python scripts/build_frontend.py"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["backend*"]
+namespaces = false
