@@ -1,0 +1,18 @@
+[
+  {
+    "name": "e-commerce request",
+    "message": "We need an online store for our handmade candle brand. Customers should browse the collection, filter by scent, and check out with Stripe. We want to launch ahead of the holiday season."
+  },
+  {
+    "name": "mobile application request",
+    "message": "Build a mobile app for our neighborhood running club so members can see upcoming runs, RSVP, and receive route updates. We are not sure whether iOS only is enough."
+  },
+  {
+    "name": "website redesign request",
+    "message": "Our nonprofit website feels dated. Please refresh the visual design, make the donation path easier to find, and improve the experience on phones. The team would like to show a new direction at the next board meeting."
+  },
+  {
+    "name": "vague business request",
+    "message": "We need something more modern that helps the business grow. Can you make it feel premium and get it live soon?"
+  }
+]
